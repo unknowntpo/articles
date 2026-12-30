@@ -62,6 +62,23 @@ const config: Config = {
     ],
   ],
 
+  plugins: [
+    [
+      '@docusaurus/plugin-client-redirects',
+      {
+        // Root-level URLs from the old Hugo site that are still linked externally.
+        redirects: [
+          {from: ['/syncpool', '/sync.pool'], to: '/blog/sync-pool'},
+          {from: '/idx-only-scan', to: '/blog/idx-only-scan'},
+          {from: '/nested-json', to: '/blog/nested-json'},
+          {from: '/chatgpt-first-glance', to: '/blog/chatgpt-first-glance'},
+          {from: '/my-first-post', to: '/blog/my-first-post'},
+          {from: '/type_state_pattern', to: '/blog/type-state-pattern'},
+        ],
+      },
+    ],
+  ],
+
   themeConfig: {
     colorMode: {
       respectPrefersColorScheme: true,
